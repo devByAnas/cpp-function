@@ -168,7 +168,7 @@ g++ main.cpp -o main
 ```
 project/
 │
-├── main.cpp      # Source code
+├── function.cpp      # Source code
 └── README.md     # This file
 ```
 
